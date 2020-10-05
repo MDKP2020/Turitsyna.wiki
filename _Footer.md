@@ -10,4 +10,5 @@
 <a href="https://ibb.co/f2jBzC7"><img src="https://i.ibb.co/KXTRp9H/2020-10-05-160859.png" alt="2020-10-05-160859" border="0"></a>
 
 ### Добавить студентов в группу
+<a href="https://ibb.co/TvTTVXk"><img src="https://i.ibb.co/kHyyRnx/2020-10-05-164918.png" alt="2020-10-05-164918" border="0"></a>
 <a href="https://ibb.co/NTRqDr1"><img src="https://i.ibb.co/kmZTbJ3/2020-10-05-160328.png" alt="2020-10-05-160328" border="0"></a>
