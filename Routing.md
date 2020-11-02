@@ -1,8 +1,8 @@
 Добавить студента в группу - /enrollment/add
-
-Удалить студента в группу - /enrollment/delete
-Изменить группу у студента - /enrollment/chngStudentGroup
-Изменить название группы - /enrollment/chngGroupName
+В теле запроса находится объект student {ФИО, №Группы, №Зачетки}
+Удалить студента из группы - /enrollment/delete {StudentId}
+Изменить группу у студента - /enrollment/chngStudentGroup {StudentId, newGroupId}
+Изменить название группы - /enrollment/chngGroupName {GroupId, newGroupName}
 Проверить название группы - /
 Отправить Список студентов выбранной группы (учитывая фильтры) - 
 Проверить наличие пустых групп - 
