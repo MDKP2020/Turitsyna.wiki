@@ -1,4 +1,4 @@
-Добавить студента в группу - /enrollment/add
+1. Добавить студента в группу - /enrollment/add
 1. В теле запроса находится объект student {ФИО, №Группы, №Зачетки}
 1. Удалить студента из группы - /enrollment/delete {StudentId}
 1. Изменить группу у студента - /enrollment/chngStudentGroup {StudentId, newGroupId}
