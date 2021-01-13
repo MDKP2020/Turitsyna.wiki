@@ -1,8 +1,8 @@
 1. Добавить студента в группу - /enrollment/add В теле запроса находится объект student {Фамилия, Имя, Отчество, №Группы}
 -.В теле запроса находится объект student {Фамилия, Имя, Отчество, №Группы}
 1. Удалить студента из группы - /enrollment/delete {StudentId, GroupID}   (так как студент может быть в двух группах одновременно очно и заочно)
-1. Изменить группу у студента - /enrollment/chngStudentGroup {StudentId, oldGroupId, newGroupId}
-1. Изменить название группы - /enrollment/chngGroupName {GroupId, newGroupName}
+1. Изменить группу у студента - /enrollment/changeStudentGroup {StudentId, oldGroupId, newGroupId}
+1. Изменить название группы - /enrollment/changeGroupName {GroupId, newGroupName}
 1. Получить список студентов выбранной группы (учитывая фильтры) - /enrollment/getGroupStudents {Дата, курс, направление, названия групп}
 1. Проверить наличие пустых групп - /enrollment/checkEmptyGroups
 1. Сформировать список [группа, в которую будет переведен студент; студент] - /transfer/createListStudents
