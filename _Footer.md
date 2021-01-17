@@ -17,7 +17,7 @@
 <a href="https://ibb.co/5x280KM"><img src="https://i.ibb.co/rfv6jd7/6.jpg" alt="6" border="0"></a>
 
 ### Просмотр переведённой группы
-<a href="https://ibb.co/th2jRvN"><img src="https://i.ibb.co/FWYZpyf/7.png" alt="7" border="0"></a>
+<a href="https://ibb.co/vddRdyf"><img src="https://i.ibb.co/bvvDvwY/8.jpg" alt="8" border="0"></a>
 
 ### Переименовать переведённую группу
 <a href="https://ibb.co/th2jRvN"><img src="https://i.ibb.co/FWYZpyf/7.png" alt="7" border="0"></a>
